@@ -14,6 +14,8 @@ Your salary: ${employee.salary}
 <br>
 Your department: ${employee.department}
 <br>
+Your car brand: ${employee.carBrand}
+<br>
 
 </body>
 </html>

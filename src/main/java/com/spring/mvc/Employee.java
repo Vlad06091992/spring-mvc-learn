@@ -6,7 +6,9 @@ import java.util.Map;
 public class Employee {
     private String surname;
     private String name;
+    private String carBrand;
     private Map<String,String> departments;
+    private Map<String,String> carBrands;
 
     public String getDepartment() {
         return department;
@@ -24,6 +26,11 @@ public class Employee {
         this.departments.put("IT","Information Technology");
         this.departments.put("HR","Human Resources");
         this.departments.put("Sales","Sales");
+
+        this.carBrands = new HashMap<>();
+        this.carBrands.put("BMW","BMW");
+        this.carBrands.put("Audi","Audi");
+        this.carBrands.put("VAZ","VAZ");
     }
 
     public String getName() {
@@ -58,5 +65,21 @@ public class Employee {
 
     public void setSalary(int salary) {
         this.salary = salary;
+    }
+
+    public String getCarBrand() {
+        return carBrand;
+    }
+
+    public void setCarBrand(String carBrand) {
+        this.carBrand = carBrand;
+    }
+
+    public Map<String, String> getCarBrands() {
+        return carBrands;
+    }
+
+    public void setCarBrands(Map<String, String> carBrands) {
+        this.carBrands = carBrands;
     }
 }
