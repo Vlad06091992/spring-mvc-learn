@@ -7,7 +7,7 @@
 </head>
 <body>
   <h2>Hello World!!!!!!!</h2>
-  <a href="/askDetails">ссылка</a>
+  <a href="/employee/askDetails">ссылка</a>
   <!-- пример вывода параметра -->
   <!-- <p>Ваше имя: ${param.employeeName}</p> -->
 </body>

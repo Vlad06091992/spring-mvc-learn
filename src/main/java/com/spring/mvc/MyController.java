@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 //import jakarta.servlet.http.HttpServletRequest;
 
 @Controller
+@RequestMapping("/employee")
 public class MyController {
     @RequestMapping("/")
     public String showFirstView() {
