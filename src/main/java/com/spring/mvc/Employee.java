@@ -9,6 +9,7 @@ public class Employee {
     private String carBrand;
     private Map<String,String> departments;
     private Map<String,String> carBrands;
+    private String[] languages;
 
     public String getDepartment() {
         return department;
@@ -81,5 +82,13 @@ public class Employee {
 
     public void setCarBrands(Map<String, String> carBrands) {
         this.carBrands = carBrands;
+    }
+
+    public String[] getLanguages() {
+        return languages;
+    }
+
+    public void setLanguages(String[] languages) {
+        this.languages = languages;
     }
 }

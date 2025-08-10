@@ -16,6 +16,11 @@ Your department: ${employee.department}
 <br>
 Your car brand: ${employee.carBrand}
 <br>
-
+Landuage(s):
+<ul>
+<c:forEach var="lang" items="${employee.languages}">
+<li>${lang}</li>
+</c:forEach>
+</ul>
 </body>
 </html>
