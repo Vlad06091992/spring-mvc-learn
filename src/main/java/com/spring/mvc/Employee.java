@@ -3,9 +3,15 @@ package com.spring.mvc;
 import java.util.HashMap;
 import java.util.Map;
 
+import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+
 public class Employee {
-    private String surname;
+    @NotEmpty(message = "required")
     private String name;
+    @Size(min = 6,message = "min length 6 symbols")
+    private String surname;
     private String carBrand;
     private Map<String,String> departments;
     private Map<String,String> carBrands;
