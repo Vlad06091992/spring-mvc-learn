@@ -12,6 +12,8 @@ Your surname: ${employee.surname}
 <br>
 Your salary: ${employee.salary}
 <br>
+Your phone: ${employee.phoneNumber}
+<br>
 Your department: ${employee.department}
 <br>
 Your car brand: ${employee.carBrand}

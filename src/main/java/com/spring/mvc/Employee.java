@@ -3,31 +3,23 @@ package com.spring.mvc;
 import java.util.HashMap;
 import java.util.Map;
 
-import jakarta.validation.constraints.NotEmpty;
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.*;
 
 public class Employee {
     @NotEmpty(message = "required")
     private String name;
     @Size(min = 6,message = "min length 6 symbols")
     private String surname;
+    @Pattern(regexp = "\\d{3}-\\d{2}-\\d{2}", message = "please use pattern XXX-XX-XX")
+    private String phoneNumber;
+    @Max(value = 1000, message = "must be less than 1001")
+    @Min(value = 100, message = "must be greater than 499")
+    private int salary;
     private String carBrand;
     private Map<String,String> departments;
     private Map<String,String> carBrands;
     private String[] languages;
-
-    public String getDepartment() {
-        return department;
-    }
-
-    public void setDepartment(String department) {
-        this.department = department;
-    }
-
     private String department;
-    private int salary;
-
     public Employee() {
         this.departments = new HashMap<>();
         this.departments.put("IT","Information Technology");
@@ -96,5 +88,21 @@ public class Employee {
 
     public void setLanguages(String[] languages) {
         this.languages = languages;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public void setDepartment(String department) {
+        this.department = department;
+    }
+
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
     }
 }
