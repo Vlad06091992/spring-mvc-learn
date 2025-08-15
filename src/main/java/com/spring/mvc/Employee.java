@@ -3,6 +3,7 @@ package com.spring.mvc;
 import java.util.HashMap;
 import java.util.Map;
 
+import com.spring.mvc.validation.CheckEmail;
 import jakarta.validation.constraints.*;
 
 public class Employee {
@@ -15,6 +16,8 @@ public class Employee {
     @Max(value = 1000, message = "must be less than 1001")
     @Min(value = 100, message = "must be greater than 499")
     private int salary;
+    @CheckEmail(value = "abc.com", message = "email must end with abc.com")
+    private String email;
     private String carBrand;
     private Map<String,String> departments;
     private Map<String,String> carBrands;
@@ -104,5 +107,13 @@ public class Employee {
 
     public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 }
